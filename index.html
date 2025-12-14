@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Задоволення від кожного шматочка — Галерея рецептів</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <input class="visually-hidden" type="radio" name="type" id="type-all" checked>
+  <input class="visually-hidden" type="radio" name="type" id="type-cake">
+  <input class="visually-hidden" type="radio" name="type" id="type-cookie">
+  <input class="visually-hidden" type="radio" name="type" id="type-tart">
+
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand__logo" aria-hidden="true">🍰</div>
+        <div class="brand__text">
+          <div class="brand__title">Книга рецептів</div>
+          <div class="brand__subtitle">Задоволення від кожного шматочка</div>
+        </div>
+      </div>
+
+      <nav class="topnav" aria-label="Навігація">
+        <a class="topnav__link" href="#gallery">Галерея</a>
+        <a class="topnav__link" href="#footer">Контакти</a>
+      </nav>
+    </header>
+
+    <div class="layout">
+      <aside class="filters" aria-label="Фільтри">
+        <div class="panel">
+          <h2 class="panel__title">Фільтри</h2>
+
+          <section class="panel__block" aria-label="Фільтр калорійності">
+            <h3 class="panel__subtitle">Калорійність (до)</h3>
+            <div class="range-mock">
+              <label class="range-mock__label" for="kcal">До, ккал:</label>
+              <div class="kcal-row">
+                <input id="kcal" class="range-mock__range" type="range" min="0" max="1000" step="10" value="1000" />
+                <output id="kcalOut" class="kcal-out">1000</output>
+              </div>
+              <div class="range-mock__legend">
+                <span>0</span>
+                <span>1000</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel__block" aria-label="Фільтр за видами виробів">
+            <h3 class="panel__subtitle">Вид виробу</h3>
+            <div class="chips" role="radiogroup" aria-label="Оберіть вид виробу">
+              <label class="chip" for="type-all">Усі</label>
+              <label class="chip" for="type-cake">Торти</label>
+              <label class="chip" for="type-cookie">Печиво</label>
+              <label class="chip" for="type-tart">Тарти</label>
+            </div>
+          </section>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section class="hero">
+          <h1 class="hero__title">Галерея кондитерських рецептів</h1>
+          <p class="hero__text">Адаптивна галерея для мобільного, планшета і десктопа.</p>
+        </section>
+
+        <section id="gallery" class="gallery" aria-label="Галерея рецептів">
+          <article class="card cake" data-kcal="420">
+            <div class="card__media">
+              <img src="img/recipe-01.jpg" alt="Фото рецепта" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Шоколадний торт</h3>
+              <p class="card__desc">Ніжний бісквіт, крем і насичений смак какао.</p>
+            </div>
+            <div class="card__divider" aria-hidden="true"></div>
+            <div class="card__footer">
+              <span class="badge">420 ккал</span>
+              <a class="btn" href="#" aria-disabled="true">Детальніше</a>
+            </div>
+          </article>
+
+          <article class="card cookie" data-kcal="180">
+            <div class="card__media">
+              <img src="img/recipe-02.jpg" alt="Фото рецепта" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Вівсяне печиво</h3>
+              <p class="card__desc">Швидко, просто, корисно.</p>
+            </div>
+            <div class="card__divider" aria-hidden="true"></div>
+            <div class="card__footer">
+              <span class="badge">180 ккал</span>
+              <a class="btn" href="#" aria-disabled="true">Детальніше</a>
+            </div>
+          </article>
+
+          <article class="card tart" data-kcal="310">
+            <div class="card__media">
+              <img src="img/recipe-03.jpg" alt="Фото рецепта" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Лимонний тарт</h3>
+              <p class="card__desc">Хрустка основа й кисло-солодкий крем.</p>
+            </div>
+            <div class="card__divider" aria-hidden="true"></div>
+            <div class="card__footer">
+              <span class="badge">310 ккал</span>
+              <a class="btn" href="#" aria-disabled="true">Детальніше</a>
+            </div>
+          </article>
+
+          <article class="card cake" data-kcal="390">
+            <div class="card__media">
+              <img src="img/recipe-04.jpg" alt="Фото рецепта" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Морквяний торт</h3>
+              <p class="card__desc">Соковитий корж з горішками та крем-сиром.</p>
+            </div>
+            <div class="card__divider" aria-hidden="true"></div>
+            <div class="card__footer">
+              <span class="badge">390 ккал</span>
+              <a class="btn" href="#" aria-disabled="true">Детальніше</a>
+            </div>
+          </article>
+
+          <article class="card cookie" data-kcal="210">
+            <div class="card__media">
+              <img src="img/recipe-05.jpg" alt="Фото рецепта" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Пісочне печиво</h3>
+              <p class="card__desc">Розсипчасте та ароматне.</p>
+            </div>
+            <div class="card__divider" aria-hidden="true"></div>
+            <div class="card__footer">
+              <span class="badge">210 ккал</span>
+              <a class="btn" href="#" aria-disabled="true">Детальніше</a>
+            </div>
+          </article>
+
+          <article class="card tart" data-kcal="280">
+            <div class="card__media">
+              <img src="img/recipe-06.jpg" alt="Фото рецепта" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Ягідний тарт</h3>
+              <p class="card__desc">Заварний крем + сезонні ягоди.</p>
+            </div>
+            <div class="card__divider" aria-hidden="true"></div>
+            <div class="card__footer">
+              <span class="badge">280 ккал</span>
+              <a class="btn" href="#" aria-disabled="true">Детальніше</a>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <footer id="footer" class="footer" aria-label="Футер">
+      <div class="footer__col">
+        <div class="footer__title">Книга рецептів</div>
+        <div class="footer__text">Адаптивна галерея.</div>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__title">Контакти</div>
+        <div class="footer__text">email: ivanodnoroh333@mail.com</div>
+        <div class="footer__text">тел: +380689864569</div>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__title">Посилання</div>
+        <a class="footer__link" href="#gallery">Галерея</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const slider = document.getElementById('kcal');
+    const out = document.getElementById('kcalOut');
+    const cards = Array.from(document.querySelectorAll('.card[data-kcal]'));
+
+    function applyKcal() {
+      const max = Number(slider.value);
+      out.value = String(max);
+      out.textContent = String(max);
+      cards.forEach(card => {
+        const kcal = Number(card.dataset.kcal);
+        card.hidden = kcal > max;
+      });
+    }
+
+    slider.addEventListener('input', applyKcal);
+    applyKcal();
+  </script>
+</body>
+</html>
